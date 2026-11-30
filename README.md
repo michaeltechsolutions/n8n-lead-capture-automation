@@ -13,7 +13,11 @@ A business automation solution designed to streamline lead capture, CRM manageme
 - Improve business productivity
 
 ## ⚙️ Workflow Architecture
+## 📸 Workflow Preview
 
+![n8n Lead Capture Automation](workflow-preview.jpeg)
+
+The workflow connects Tally, Google Sheets, Gmail and Google Calendar to automate lead management and customer follow-ups.
 ```mermaid
 graph TD
     A[Tally Form Submission] --> B[Google Sheets CRM]
